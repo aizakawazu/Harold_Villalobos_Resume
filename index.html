@@ -8,16 +8,16 @@
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {
-    --bg: #0d0f14;
-    --surface: #141720;
-    --surface2: #1c2030;
-    --border: rgba(255,255,255,0.07);
-    --text: #e8eaf0;
-    --muted: #8a8fa8;
-    --accent: #4f9cf9;
-    --accent2: #a78bfa;
-    --gold: #f0c060;
-    --green: #4ade80;
+    --bg: #f8f7f4;
+    --surface: #ffffff;
+    --surface2: #f0eee9;
+    --border: rgba(0,0,0,0.08);
+    --text: #1a1c24;
+    --muted: #6b7280;
+    --accent: #1d6fc4;
+    --accent2: #6d28d9;
+    --gold: #b45309;
+    --green: #16a34a;
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -50,8 +50,8 @@
     position: fixed;
     inset: 0;
     background-image:
-      linear-gradient(rgba(79,156,249,0.03) 1px, transparent 1px),
-      linear-gradient(90deg, rgba(79,156,249,0.03) 1px, transparent 1px);
+      linear-gradient(rgba(0,0,0,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,0,0,0.04) 1px, transparent 1px);
     background-size: 40px 40px;
     pointer-events: none;
     z-index: 0;
@@ -82,7 +82,7 @@
     font-weight: 700;
     line-height: 1.1;
     letter-spacing: -0.02em;
-    color: #fff;
+    color: #0f172a;
   }
 
   .hero-title span {
@@ -154,7 +154,7 @@
     border-radius: 16px;
     object-fit: cover;
     border: 2px solid var(--border);
-    box-shadow: 0 0 40px rgba(79,156,249,0.15), 0 20px 60px rgba(0,0,0,0.5);
+    box-shadow: 0 0 0 4px #e2e8f0, 0 20px 40px rgba(0,0,0,0.12);
     flex-shrink: 0;
   }
 
@@ -173,12 +173,12 @@
     border: none;
     cursor: pointer;
     transition: all 0.2s;
-    box-shadow: 0 4px 20px rgba(79,156,249,0.3);
+    box-shadow: 0 4px 16px rgba(29,111,196,0.25);
   }
 
   .download-btn:hover {
     transform: translateY(-2px);
-    box-shadow: 0 8px 28px rgba(79,156,249,0.4);
+    box-shadow: 0 8px 24px rgba(29,111,196,0.35);
   }
 
   .download-btn svg { width: 15px; height: 15px; }
@@ -231,7 +231,7 @@
     font-family: 'Playfair Display', serif;
     font-size: 1.15rem;
     font-weight: 700;
-    color: #fff;
+    color: #0f172a;
     margin-bottom: 2px;
   }
 
@@ -268,7 +268,7 @@
 
   .exp-bullets li {
     font-size: 0.875rem;
-    color: #adb5cc;
+    color: #374151;
     padding-left: 16px;
     position: relative;
     line-height: 1.6;
@@ -336,7 +336,7 @@
   .edu-school {
     font-family: 'Playfair Display', serif;
     font-size: 1.05rem;
-    color: #fff;
+    color: #0f172a;
     margin-bottom: 4px;
   }
 
